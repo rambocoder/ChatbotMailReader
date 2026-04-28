@@ -1,6 +1,6 @@
 # ChatbotMailReader
 
-A Next.js 14 app that authenticates users via Microsoft Entra ID and reads their Outlook emails and SharePoint documents using Microsoft Graph API.
+A React + Express app that authenticates users via Microsoft Entra ID (MSAL) and reads their Outlook emails and SharePoint documents using Microsoft Graph API.
 
 ## Setup
 
@@ -10,8 +10,8 @@ A Next.js 14 app that authenticates users via Microsoft Entra ID and reads their
 2. Name: anything (e.g. `ChatbotMailReader`)
 3. Supported account types: *Accounts in this organizational directory only* (or Multitenant if needed)
 4. Redirect URIs — add both:
-   - `http://localhost:3000/api/auth/callback/microsoft-entra-id` (local dev)
-   - `https://ChatbotMailReaderAzure2026.azurewebsites.net/api/auth/callback/microsoft-entra-id` (production)
+   - `http://localhost:3001/auth/callback` (local dev — Express handles this)
+   - `https://ChatbotMailReaderAzure2026.azurewebsites.net/auth/callback` (production)
 5. Click **Register**
 
 ### 2. Add API Permissions
